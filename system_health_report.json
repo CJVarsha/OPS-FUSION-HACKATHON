@@ -1,0 +1,28 @@
+{
+  "timestamp": "2025-09-18 13:42:07",
+  "system_health": {
+    "dependencies": true,
+    "audio_processing": true,
+    "original_model": true,
+    "tflite_models": {
+      "Standard TFLite": {
+        "working": true,
+        "inference_time": 10.371923446655273,
+        "prediction": 5.0914586608996615e-05
+      },
+      "Quantized TFLite": {
+        "working": true,
+        "inference_time": 10.392904281616211,
+        "prediction": 7.882841600803658e-05
+      }
+    },
+    "mobile_app_files": true,
+    "streamlit": true
+  },
+  "performance_metrics": {
+    "original_model_inference_ms": 384.2935562133789,
+    "tflite_standard_working": true,
+    "tflite_quantized_working": true
+  },
+  "overall_status": "HEALTHY"
+}
